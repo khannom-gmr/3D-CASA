@@ -1,0 +1,73 @@
+# depslib dependency file v1.0
+1780948033 source:c:\users\usuario\downloads\computacion grafica jc\casita\camera.cpp
+	"camera.h"
+	<cmath>
+	<algorithm>
+	<GL/glut.h>
+
+1780950134 c:\users\usuario\downloads\computacion grafica jc\casita\camera.h
+	"object3d.h"
+
+1782107191 c:\users\usuario\downloads\computacion grafica jc\casita\object3d.h
+	<string>
+
+1780949498 source:c:\users\usuario\downloads\computacion grafica jc\casita\controller3d.cpp
+	"controller3d.h"
+	<cstdlib>
+	<GL/glut.h>
+	<cmath>
+
+1780950169 c:\users\usuario\downloads\computacion grafica jc\casita\controller3d.h
+	<array>
+	"scene.h"
+	"camera.h"
+	"renderer3d.h"
+	"window.h"
+
+1780950249 c:\users\usuario\downloads\computacion grafica jc\casita\scene.h
+	<vector>
+	<memory>
+	<string>
+	"object3d.h"
+	"camera.h"
+
+1780938259 c:\users\usuario\downloads\computacion grafica jc\casita\renderer3d.h
+	"scene.h"
+	"camera.h"
+
+1780938259 c:\users\usuario\downloads\computacion grafica jc\casita\window.h
+	<functional>
+	<string>
+
+1781561653 source:c:\users\usuario\downloads\computacion grafica jc\casita\main3d.cpp
+	"controller3d.h"
+	"scene.h"
+	"camera.h"
+
+1782107178 source:c:\users\usuario\downloads\computacion grafica jc\casita\object3d.cpp
+	"object3d.h"
+	<cmath>
+	<sstream>
+	<GL/glut.h>
+	<GL/glu.h>
+
+1782107194 source:c:\users\usuario\downloads\computacion grafica jc\casita\renderer3d.cpp
+	"renderer3d.h"
+	<cmath>
+	<sstream>
+	<iomanip>
+	<string>
+	<GL/glut.h>
+	<GL/glu.h>
+
+1782086421 source:c:\users\usuario\downloads\computacion grafica jc\casita\scene.cpp
+	"scene.h"
+	<fstream>
+	<sstream>
+	<algorithm>
+	<cmath>
+
+1780938259 source:c:\users\usuario\downloads\computacion grafica jc\casita\window.cpp
+	"window.h"
+	<GL/glut.h>
+
